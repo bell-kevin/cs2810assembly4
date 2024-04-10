@@ -160,7 +160,7 @@ GetYear:
 	and eax, 1111111000000000b
 	shr eax, 9
 
-	add eax, 7BCh
+	add eax, 7BCh ;7BCh is 1980
 
 	xor dx, dx
 	mov bx, 1000
